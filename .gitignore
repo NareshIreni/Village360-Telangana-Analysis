@@ -1,0 +1,33 @@
+# Raw source datasets
+data/raw_data/
+
+# Exclude intermediate processed datasets
+data/processed/*
+!data/processed/Census_Village_SQL_Ready.csv
+!data/processed/LGD_Districts_Cleaned.csv
+!data/processed/LGD_SubDistricts_Cleaned.csv
+!data/processed/LGD_Villages_Cleaned.csv
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Credentials and environment variables
+.env
+*.pem
+*.key
+
+# Backup Power BI reports
+*- Backup.pbix
+
+# Older Python notebooks
+python/Village360_Data_Cleaning.ipynb

@@ -1,0 +1,622 @@
+S.No.,District Code,District Name,Sub-district Code,Sub-district Version,Sub-district Name (In English),Sub-district Name (In Local),Census 2001 Code,Census 2011 Code
+1,518,Ranga Reddy,6319,2,Abdullapurmet,అబ్దుల్లాపూర్మెట్,0,0
+2,694,Nagarkurnool,4579,2,Achampet,అచ్చం పేట,31,4579
+3,514,Nalgonda,6304,3,Adavidevulapalli,అడవిదేవులపల్లి,0,0
+4,697,Yadadri Bhuvanagiri,6310,2,Adda Guduru,అడ్డగూడూరు,0,0
+5,512,Mahabubnagar,4586,4,Addakal,అడ్డాకల్,38,4586
+6,501,Adilabad,6221,5,Adilabad Rural,ఆదిలాబాద్ (రూరల్),0,0
+7,501,Adilabad,4306,6,Adilabad Urban,ఆదిలాబాద్ (అర్బన్),2,4306
+8,692,Siddipet,7524,1,Akberpet-Bhoompally,Akberpet-Bhoompally,0,0
+9,692,Siddipet,6285,2,Akkannapet,అక్కన్నపేట,0,0
+10,697,Yadadri Bhuvanagiri,4617,3,Alair,ఆలేరు,5,4617
+11,695,Jogulamba Gadwal,4612,3,Alampur,ఆలంపూర్,64,4612
+12,513,Medak,4470,2,Alladurg,అల్లాదుర్గ్,20,4470
+13,690,Bhadradri Kothagudem,6267,3,Allapalli,ఆళ్ళపల్లి,0,0
+14,516,Nizamabad,7528,1,Aloor,Aloor,0,0
+15,700,Medchal Malkajgiri,6328,1,Alwal,అల్వాల్,0,0
+16,518,Ranga Reddy,4563,3,Amangal,అమంగల్,15,4563
+17,693,Wanaparthy,6290,2,Amarchintha,అమరచింత,0,0
+18,507,Hyderabad,4502,1,Amberpet,అంబర్ పేట్,7,4502
+19,691,Sangareddy,6276,2,Ameenpur,అమిన్ పూర్,0,0
+20,507,Hyderabad,4497,1,Ameerpet,అమీర్ పేట్,2,4497
+21,694,Nagarkurnool,4578,3,Amrabad,అమ్రాబాద్,30,4578
+22,696,Suryapet,6302,1,Ananthagiri,అనంతగిరి,0,0
+23,691,Sangareddy,4479,2,Andole,ఆందోల్,29,4479
+24,690,Bhadradri Kothagudem,6268,1,Annapureddypalli,అన్నపురెడ్డిపల్లి,0,0
+25,682,Peddapalli,6214,1,Anthergaon,అంతర్ గాం,0,0
+26,514,Nalgonda,4660,2,Anumula,అనుముల,48,4660
+27,516,Nizamabad,4360,3,Armoor,ఆర్మూర్,4,4360
+28,699,Kumuram Bheem Asifabad,4319,2,Asifabad,ఆసిఫాబాద్,15,4319
+29,507,Hyderabad,4506,2,Asif Nagar,ఆసిఫ్ నగర్,11,4506
+30,690,Bhadradri Kothagudem,4728,2,Aswapuram,అశ్వాపురం,6,4728
+31,690,Bhadradri Kothagudem,4749,2,Aswaraopeta,అశ్వారావుపేట,27,4749
+32,686,Hanumakonda,4694,4,Athmakur,ఆత్మాకూర్,23,4694
+33,693,Wanaparthy,4592,5,Atmakur,ఆత్మకూర్,44,4592
+34,697,Yadadri Bhuvanagiri,4626,3,Atmakur (M),ఆత్మకూరు (మో),14,4626
+35,696,Suryapet,4622,2,Atmakur (S),ఆత్మకూరు (సూ),10,4622
+36,689,Jangoan,4674,2,Bachannapet,బచ్చన్నపేట,3,4674
+37,700,Medchal Malkajgiri,6315,1,Bachupally,బాచ్ పల్లి,0,0
+38,507,Hyderabad,4508,1,Bahadurpura,బహదూర్ పుర,13,4508
+39,700,Medchal Malkajgiri,4517,3,Balanagar,బాలానగర్,6,4517
+40,512,Mahabubnagar,4557,2,Balanagar,బాలనగర్,9,4557
+41,518,Ranga Reddy,6323,1,Balapur,బాలాపూర్,0,0
+42,516,Nizamabad,4361,3,Balkonda,బాల్కోండ,5,4361
+43,694,Nagarkurnool,4597,2,Balmoor,బల్మూర్,49,4597
+44,507,Hyderabad,4509,1,Bandlaguda,బండ్లగూడ,14,4509
+45,685,Kamareddy,4383,2,Banswada,బాన్స్ వాడ,27,4383
+46,698,Vikarabad,4532,3,Bantwaram,బంట్వారం,21,4532
+47,680,Nirmal,6205,2,Basar,బాసర,0,0
+48,698,Vikarabad,4535,2,Basheerabad,బషీరాబాద్,24,4535
+49,688,Mahabubabad,4742,2,Bayyaram,బయ్యారం,20,4742
+50,501,Adilabad,4323,2,Bazarhatnoor,బజార్ హత్నూర్,19,4323
+51,681,Jagitial,6212,4,Beerpur,బీర్ పూర్,0,0
+52,692,Siddipet,4437,6,Bejjanki,బెజ్జంకి,44,4437
+53,699,Kumuram Bheem Asifabad,4317,4,Bejjur,బెజ్జూర్,13,4317
+54,501,Adilabad,4308,2,Bela,బేల,4,4308
+55,684,Mancherial,4350,3,Bellampally,బెల్లంపల్లి,46,4350
+56,690,Bhadradri Kothagudem,4730,2,Bhadrachalam,భద్రాచలం,8,4730
+57,680,Nirmal,4339,2,Bhainsa,భైంసా,35,4339
+58,686,Hanumakonda,4448,6,Bheemadevarpalli,భీందేవరపల్లి,55,4448
+59,684,Mancherial,6228,1,Bheemaram,భీమారం,0,0
+60,681,Jagitial,7541,1,Bheemaram (20),Bheemaram (20),0,0
+61,516,Nizamabad,4364,1,Bheemgal,భీంగల్,8,4364
+62,684,Mancherial,4328,4,Bheemini,భీమిని,24,4328
+63,501,Adilabad,6223,2,Bheempur,భీంపూర్,0,0
+64,685,Kamareddy,4391,3,Bhiknoor,బిక్ నూర్,35,4391
+65,697,Yadadri Bhuvanagiri,4628,2,Bhongir,భూవనగిరి,16,4628
+66,512,Mahabubnagar,4574,2,Bhoothpur,బూత్పూర్,26,4574
+67,501,Adilabad,7529,1,Bhoraj,Bhoraj,0,0
+68,687,Jayashankar Bhupalapally,4682,3,Bhupalpally,భూపాల్ పల్లి,11,4682
+69,697,Yadadri Bhuvanagiri,4629,2,Bibinagar,బీబినగర్,17,4629
+70,685,Kamareddy,6242,1,Bibipet,బీబీపేట్,0,0
+71,685,Kamareddy,4374,3,Bichkunda,బిచ్కుంద,18,4374
+72,694,Nagarkurnool,4584,3,Bijinapally,బిజినేపల్లి,36,4584
+73,685,Kamareddy,4375,4,Birkur,బీర్కూర్,19,4375
+74,501,Adilabad,4324,2,Boath,బోథ్,20,4324
+75,516,Nizamabad,4370,2,Bodhan,బోధన్,14,4370
+76,683,Rajanna Sircilla,4429,3,Boinpalli,బోయినిపల్లి,36,4429
+77,698,Vikarabad,4550,5,Bomaraspeta,బోంరాస్ పేట,2,4550
+78,697,Yadadri Bhuvanagiri,4613,2,Bommalaramaram,బొమ్మలరామారం,1,4613
+79,509,Khammam,4765,1,Bonakal,బోనకల్,43,4765
+80,697,Yadadri Bhuvanagiri,4630,3,B Pochampally,బి.పోచంపల్లి,18,4630
+81,681,Jagitial,6213,3,Buggaram,బుగ్గారం,0,0
+82,690,Bhadradri Kothagudem,4736,2,Burgampahad,బూర్గంపాడు,14,4736
+83,514,Nalgonda,4652,3,Chandampeta,చందంపేట,40,4652
+84,690,Bhadradri Kothagudem,4747,3,Chandrugonda,చండ్రుగొండ,25,4747
+85,514,Nalgonda,4655,2,Chandur,చండూరు,43,4655
+86,516,Nizamabad,6669,1,Chandur,చందూర్,0,0
+87,683,Rajanna Sircilla,4419,3,Chandurthi,చందుర్తి,26,4419
+88,694,Nagarkurnool,6293,1,Charakonda,చారకోండ,0,0
+89,507,Hyderabad,4510,1,Charminar,చార్మినార్,15,4510
+90,513,Medak,4466,3,Chegunta,చేగుంట,16,4466
+91,522,Warangal,4712,1,Chennaraopet,చెన్నారావుపేట,41,4712
+92,684,Mancherial,4356,2,Chennur,చెన్నూర్,52,4356
+93,692,Siddipet,4672,4,Cherial,చేర్యాల,1,4672
+94,690,Bhadradri Kothagudem,4726,2,Cherla,చర్ల,4,4726
+95,518,Ranga Reddy,4529,1,Chevella,చేవెళ్ళ,18,4529
+96,508,Karimnagar,4442,1,Chigurumamidi,చిగురుమామిడి,49,4442
+97,696,Suryapet,4667,2,Chilkur,చిలుకూరు,55,4667
+98,513,Medak,6274,4,Chilpched,చిలపు చెడు,0,0
+99,689,Jangoan,6259,1,Chilpur,చిల్పూర్,0,0
+100,512,Mahabubnagar,4587,2,Chinnachintakunta,చిన్నచింతకుంట,39,4587
+101,688,Mahabubabad,6254,2,Chinnagudur,చిన్నగూడూర్,0,0
+102,692,Siddipet,4460,3,Chinnakodur,చిన్నకోడూర్,11,4460
+103,693,Wanaparthy,6287,2,Chinnambavi,చిన్నంబావి,0,0
+104,699,Kumuram Bheem Asifabad,6314,1,Chintalamanepally,చింతాల మానెపల్లి,0,0
+105,509,Khammam,4760,1,Chinthakani,చింతకాని,38,4760
+106,696,Suryapet,6303,1,Chinthalapalem,చింతలపాలెం (మల్లారెడ్డి గూడెం),0,0
+107,514,Nalgonda,4650,2,Chinthapally,చింతపల్లి,38,4650
+108,514,Nalgonda,4633,2,Chityal,చిట్యాల,21,4633
+109,687,Jayashankar Bhupalapally,4681,3,Chityal,చిట్యాల,10,4681
+110,696,Suryapet,4639,3,Chivemla,చివ్వేంల,27,4639
+111,508,Karimnagar,4424,1,Choppadandi,చొప్పదండి,31,4424
+112,697,Yadadri Bhuvanagiri,4631,2,Choutuppal,చౌట్టుప్పల్,19,4631
+113,698,Vikarabad,7186,4,Chowdapur,,0,0
+114,691,Sangareddy,7188,1,Chowtakur,,0,0
+115,690,Bhadradri Kothagudem,6376,1,Chunchupalli,చుంచుపల్లి,0,0
+116,699,Kumuram Bheem Asifabad,4329,4,Dahegoan,దహెగాం,25,4329
+117,721,Narayanpet,4553,3,Damargidda,దామర్ గిద్ద,5,4553
+118,686,Hanumakonda,6375,3,Damera,దామెర,0,0
+119,514,Nalgonda,4663,3,Dameracherla,దామెరచర్ల,51,4663
+120,690,Bhadradri Kothagudem,4750,2,Dammapeta,దమ్మపేట,28,4750
+121,684,Mancherial,4348,3,Dandepally,దండెపల్లి,44,4348
+122,688,Mahabubabad,6255,1,Danthalapalle,దంతాలపల్లి,0,0
+123,680,Nirmal,6207,2,Dasturabad,దస్తూరబాద్,0,0
+124,512,Mahabubnagar,4573,3,Devarakadra,దేవర కద్ర,25,4573
+125,514,Nalgonda,4653,4,Devarakonda,దేవరకొండ,41,4653
+126,689,Jangoan,4701,2,Devaruppula,దేవరుప్పుల,30,4701
+127,721,Narayanpet,4572,3,Dhanwada,దన్వాడ,24,4572
+128,681,Jagitial,4397,5,Dharmapuri,ధర్మపురి,5,4397
+129,682,Peddapalli,4411,3,Dharmaram,ధర్మారం,18,4411
+130,686,Hanumakonda,4677,4,Dharmasagar,ధర్మసాగర్,6,4677
+131,695,Jogulamba Gadwal,4591,5,Dharoor,ధరూర్,43,4591
+132,516,Nizamabad,4378,4,Dharpally,ధర్ పల్లి,22,4378
+133,698,Vikarabad,4531,2,Dharur,ధారూరు,20,4531
+134,692,Siddipet,7189,1,Dhoolmitta,,0,0
+135,516,Nizamabad,4377,4,Dichpally,డిచ్ పల్లి,21,4377
+136,680,Nirmal,4343,4,Dilawarpur,దిలావర్ పూర్,39,4343
+137,698,Vikarabad,4537,2,Doma,దోమ(M),26,4537
+138,685,Kamareddy,4392,3,Domakonda,దోమకొండ,36,4392
+139,685,Kamareddy,7525,1,Dongli,Dongli,0,0
+140,516,Nizamabad,7530,1,Donkeshwar,Donkeshwar,0,0
+141,688,Mahabubabad,4722,3,Dornakal,డోర్నకల్,51,4722
+142,698,Vikarabad,4552,3,Doulathabad,దౌలతాబాద్,4,4552
+143,692,Siddipet,4465,3,Doultabad,దౌల్తాబాద్,15,4465
+144,692,Siddipet,4458,3,Dubbak,దుబ్బాక,9,4458
+145,698,Vikarabad,7540,2,Dudyal,Dudyal,0,0
+146,522,Warangal,4693,1,Duggondi,దుగ్గొండి,22,4693
+147,690,Bhadradri Kothagudem,4729,2,Dummugudem,దుమ్ముగూడెం,7,4729
+148,682,Peddapalli,4410,3,Eligaid,ఎలిగేడు,17,4410
+149,686,Hanumakonda,4449,3,Elkathurthy,ఎల్కతుర్తి,56,4449
+150,508,Karimnagar,6234,1,Ellandakunta,ఇల్లంతకుంట,0,0
+151,681,Jagitial,7539,2,Endapalli,Endapalli,0,0
+152,509,Khammam,4753,2,Enkoor,ఏనుకూరు,31,4753
+153,720,Mulugu,4685,5,Eturunagaram,ఏటూర్ నాగారం,14,4685
+154,518,Ranga Reddy,4559,2,Farooqnagar,ఫరూఖ్ నగర్,11,4559
+155,501,Adilabad,6225,1,Gadiguda,గాదిగూడ,0,0
+156,695,Jogulamba Gadwal,4603,2,Gadwal,గద్వాల్,55,4603
+157,692,Siddipet,4483,2,Gajwel,గజ్వెల్,33,4483
+158,683,Rajanna Sircilla,4433,2,Gambhiraopet,గంభీరావు పేట,40,4433
+159,512,Mahabubnagar,4538,3,Gandeed,గండీడ్(M),27,4538
+160,685,Kamareddy,4382,2,Gandhari,గాందారి,26,4382
+161,700,Medchal Malkajgiri,6316,2,Gandimaisamma Dundigal,గండిమైసమ్మ దుండిగల్,0,0
+162,518,Ranga Reddy,6320,1,Gandipet,గండిపెట్,0,0
+163,508,Karimnagar,4422,1,Gangadhara,గంగాధర,29,4422
+164,688,Mahabubabad,6253,2,Gangaram,గంగారం,0,0
+165,508,Karimnagar,6232,3,Ganneruvaram,గన్నేరువరం,0,0
+166,696,Suryapet,4666,3,Garidepally,గరిడేపల్లి,54,4666
+167,688,Mahabubabad,4743,2,Garla,గార్ల,21,4743
+168,514,Nalgonda,7526,1,Gattuppal,Gattuppal,0,0
+169,522,Warangal,4707,1,Geesugonda,గీసుగొండ,36,4707
+170,693,Wanaparthy,4585,3,Ghanpur,ఘనపూర్,37,4585
+171,687,Jayashankar Bhupalapally,4683,2,Ghanpur (Mulug),ఘణపూర్ (ములుగు),12,4683
+172,689,Jangoan,4676,3,Ghanpur (Station),ఘణపూర్(స్టేషన్),5,4676
+173,700,Medchal Malkajgiri,4523,4,Ghatkesar,ఘట్కేసర్,12,4523
+174,695,Jogulamba Gadwal,4605,4,Ghattu,గట్టు,57,4605
+175,507,Hyderabad,4507,1,Golconda,గోల్కొండ,12,4507
+176,681,Jagitial,4412,6,Gollapalli,గొల్లపల్లి,19,4412
+177,693,Wanaparthy,4596,4,Gopalpeta,గోపాల్ పేట,48,4596
+178,720,Mulugu,4688,3,Govindaraopet,గోవిందరావుపేట,17,4688
+179,501,Adilabad,4310,2,Gudihatnoor,గుడిహత్నూర్,6,4310
+180,514,Nalgonda,7527,1,Gudipally,Gudipally,0,0
+181,688,Mahabubabad,4711,2,Gudur,గూడూర్,40,4711
+182,691,Sangareddy,6277,1,Gummadidala,గుమ్మడిదల,0,0
+183,690,Bhadradri Kothagudem,4741,5,Gundala,గుండాల,19,4741
+184,697,Yadadri Bhuvanagiri,4618,3,Gundala,గుండాల,6,4618
+185,514,Nalgonda,4651,2,Gundlapally,గుండ్లపల్లి,39,4651
+186,721,Narayanpet,7523,1,Gundumal,Gundumal,0,0
+187,514,Nalgonda,4657,1,Gurrampode,గుర్రంపూడ్,45,4657
+188,684,Mancherial,6227,2,Hajipur,హజిపూర్,0,0
+189,686,Hanumakonda,4695,7,Hanamkonda,హన్మకొండ,24,4695
+190,512,Mahabubnagar,4555,1,Hanwada,హన్వాడ,7,4555
+191,686,Hanumakonda,4678,2,Hasanparthy,హసన్ పర్తి,7,4678
+192,691,Sangareddy,4489,2,Hathnoora,హత్నూర,39,4489
+193,513,Medak,6270,2,Havelighanapur,హవెలి ఘనాపూర్,0,0
+194,518,Ranga Reddy,4525,3,Hayathnagar,హయత్ నగర్,14,4525
+195,507,Hyderabad,4503,2,Himayatnagar,హిమాయత్ నగర్,8,4503
+196,692,Siddipet,4444,3,Husnabad,హుస్నాబాద్,51,4444
+197,508,Karimnagar,4446,1,Huzurabad,హుజురాబాద్,53,4446
+198,696,Suryapet,4669,2,Huzurnagar,హుజుర్ నగర్,57,4669
+199,681,Jagitial,4393,5,Ibrahimpatnam,ఇబ్రహీంపట్నం,1,4393
+200,518,Ranga Reddy,4546,2,Ibrahimpatnam,ఇబ్రహీంపట్నం,35,4546
+201,501,Adilabad,4322,2,Ichoda,ఇచ్చోడ,18,4322
+202,695,Jogulamba Gadwal,4606,3,Ieeja,అయిజ,58,4606
+203,683,Rajanna Sircilla,4436,4,Illanthakunta,ఇల్లంతకుంట,43,4436
+204,686,Hanumakonda,6249,2,Inavole,ఐనవోలు,0,0
+205,516,Nizamabad,6236,1,Indalwai,ఇందల్ వాయి,0,0
+206,501,Adilabad,4311,4,Inderavelly,ఇందర్ వెల్లి,7,4311
+207,688,Mahabubabad,7538,1,Inugurthy,Inugurthy,0,0
+208,695,Jogulamba Gadwal,4607,5,Itikyala,ఇటిక్యాల,59,4607
+209,512,Mahabubnagar,4567,1,Jadcherla,జడ్చర్ల,19,4567
+210,692,Siddipet,4484,4,Jagdevpur,జగదేవ్ పూర్,34,4484
+211,681,Jagitial,4414,4,Jagitial,జగిత్యాల్,21,4414
+212,681,Jagitial,6211,3,Jagitial Rural,జగిత్యాల రూరల్,0,0
+213,501,Adilabad,4307,4,Jainath,జైనధ్,3,4307
+214,699,Kumuram Bheem Asifabad,4320,2,Jainoor,జైనూర్,16,4320
+215,684,Mancherial,4355,3,Jaipur,జైపూర్,51,4355
+216,696,Suryapet,4623,4,Jajireddygudem,జాజిరెడ్డిగూడెం,11,4623
+217,516,Nizamabad,4366,2,Jakranpally,జక్రాన్ పల్లి,10,4366
+218,508,Karimnagar,4440,2,Jammikunta,జమ్మికుంట,47,4440
+219,689,Jangoan,4699,3,Jangoan,ఙనగామ,28,4699
+220,684,Mancherial,4334,2,Jannaram,జన్నారం,30,4334
+221,691,Sangareddy,4476,2,Jharasangam,ఝరాసంఘం,26,4476
+222,518,Ranga Reddy,6322,5,Jilled Chowdergudem,జిల్లెడ్ చౌదెర్గూడెం,0,0
+223,691,Sangareddy,4493,3,Jinnaram,జిన్నారం,43,4493
+224,685,Kamareddy,4373,4,Jukkal,జుక్కల్,17,4373
+225,682,Peddapalli,4409,4,Julapalli,జూలపల్లి,17,4409
+226,690,Bhadradri Kothagudem,4746,3,Julurpadu,జూలురుపాడు,24,4746
+227,680,Nirmal,4335,5,Kaddam Peddur,కడం పెద్దూర్,31,4335
+228,518,Ranga Reddy,6324,2,Kadthal,కడ్తాల్,0,0
+229,699,Kumuram Bheem Asifabad,4318,3,Kagaznagar,కాగజ్ నగర్,14,4318
+230,691,Sangareddy,4453,4,Kalher,కల్హేర్,4,4453
+231,509,Khammam,4763,2,Kalluru,కల్లూరు,41,4763
+232,695,Jogulamba Gadwal,6297,3,Kaloor Thimmandoddi,కలూరి తిమ్మన్ దొడ్డి,0,0
+233,694,Nagarkurnool,4576,2,Kalwakurthy,కల్వకుర్తి,28,4576
+234,686,Hanumakonda,4447,4,Kamalapur,కమలాపూర్,54,4447
+235,682,Peddapalli,4400,6,Kamanpur,కమాన్ పూర్,8,4400
+236,685,Kamareddy,4390,2,Kamareddy,కామారెడ్డి,34,4390
+237,509,Khammam,4745,2,Kamepalli,కామేపల్లి,23,4745
+238,516,Nizamabad,4363,2,Kammarpally,కమ్మర్ పల్లి,7,4363
+239,514,Nalgonda,4656,2,Kanagal,కనగల్,44,4656
+240,691,Sangareddy,6275,1,Kandi,కంది,0,0
+241,518,Ranga Reddy,4545,1,Kandukur,కందుకూరు,34,4545
+242,691,Sangareddy,4450,5,Kangti,కంగ్టి,1,4450
+243,720,Mulugu,6251,2,Kannaigudem,కన్నాయిగూడెం,0,0
+244,684,Mancherial,6229,2,Kannepally,కన్నేపల్లి,0,0
+245,700,Medchal Malkajgiri,6317,1,Kapra,కాప్రా,0,0
+246,690,Bhadradri Kothagudem,6269,1,Karakagudem,కరకగూడెం,0,0
+247,508,Karimnagar,6231,3,Karimnagar,కరీంనగర్ ,0,0
+248,508,Karimnagar,4428,4,Karimnagar Rural,కరీంనగర్ రూరల్ ,35,4428
+249,684,Mancherial,4349,2,Kasipet,కాసిపేట్,45,4349
+250,687,Jayashankar Bhupalapally,4402,2,Kataram,కాటారం,10,4402
+251,681,Jagitial,4418,2,Kathlapur,కథలాపూర్,25,4418
+252,514,Nalgonda,4635,2,Kattangur,కట్టంగూర్,23,4635
+253,700,Medchal Malkajgiri,4522,4,Keesara,కీసర(M),11,4522
+254,699,Kumuram Bheem Asifabad,4313,2,Kerameri,కెరమెరి,9,4313
+255,688,Mahabubabad,4717,3,Kesamudram,కేసముద్రం,46,4717
+256,518,Ranga Reddy,4561,2,Keshampet,కేశంపేట,13,4561
+257,514,Nalgonda,4637,2,Kethepally,కేతేపల్లి,25,4637
+258,507,Hyderabad,4505,1,Khairatabad,ఖైరతాబాద్,10,4505
+259,509,Khammam,4756,3,Khammam (Rural),ఖమ్మం రూరల్,34,4756
+260,509,Khammam,6326,1,Khammam Urban,ఖమ్మం అర్బన్,0,0
+261,680,Nirmal,4347,4,Khanapur,ఖానాపూర్,43,4347
+262,522,Warangal,4709,1,Khanapur,ఖానాపూర్,38,4709
+263,686,Hanumakonda,6247,3,Khazipet,కాజిపేట,0,0
+264,522,Warangal,6246,5,Khila Warangal,ఖిలా వరంగల్,0,0
+265,696,Suryapet,4668,3,Kodad,కోదాడ్,56,4668
+266,694,Nagarkurnool,4600,3,Kodair,కోడేరు,52,4600
+267,689,Jangoan,4702,2,Kodakandla,కొడకండ్ల,31,4702
+268,698,Vikarabad,4549,3,Kodangal,కోడంగల్,1,4549
+269,681,Jagitial,4420,2,Kodimial,కొడిమ్యాల,27,4420
+270,692,Siddipet,4443,2,Koheda,కోహెడ,50,4443
+271,691,Sangareddy,4475,2,Kohir,కోహిర్,25,4475
+272,512,Mahabubnagar,4569,2,Koilkonda,కోయిల్ కోండ,21,4569
+273,694,Nagarkurnool,4609,3,Kollapur,కొల్లాపూర్,61,4609
+274,692,Siddipet,6284,1,Komuravelli,కొమురవెల్లి,0,0
+275,683,Rajanna Sircilla,4431,3,Konaraopet,కోనరావు పేట,38,4431
+276,514,Nalgonda,6307,3,Kondamallepally,కౌండమల్లెపల్లి,0,0
+277,692,Siddipet,4462,3,Kondapak,కొండపాక,13,4462
+278,691,Sangareddy,4491,2,Kondapur,కొండాపూర్,41,4491
+279,518,Ranga Reddy,4558,3,Kondurg,కోందుర్గు,10,4558
+280,509,Khammam,4761,1,Konijerla,కొణిజర్ల,39,4761
+281,681,Jagitial,4416,5,Korutla,కోరుట్ల,23,4416
+282,721,Narayanpet,4551,4,Kosgi,కోస్గి,3,4551
+283,516,Nizamabad,4371,4,Kotagiri,కోటగిరి,15,4371
+284,684,Mancherial,4351,3,Kotapally,కోటపల్లి,47,4351
+285,698,Vikarabad,6312,2,Kotepally,కోటెపల్లి,0,0
+286,688,Mahabubabad,4710,5,Kothaguda,కొత్తగూడ,39,4710
+287,690,Bhadradri Kothagudem,4738,5,Kothagudem,కొత్తగూడెం,16,4738
+288,693,Wanaparthy,4593,3,Kothakota,కోత్తకోట,45,4593
+289,508,Karimnagar,6230,3,Kothapally,కొత్తపల్లి,0,0
+290,721,Narayanpet,7537,1,Kothapally (15),Kothapally (15),0,0
+291,687,Jayashankar Bhupalapally,7531,1,Kothapallygori,Kothapallygori,0,0
+292,518,Ranga Reddy,4560,3,Kothur,కోత్తూర్,12,4560
+293,512,Mahabubnagar,7522,1,Koukuntla,Koukuntla,0,0
+294,699,Kumuram Bheem Asifabad,4316,4,Koutala,కౌటాల,12,4316
+295,513,Medak,4480,5,Kowdipally,కౌడిపల్లి,30,4480
+296,721,Narayanpet,6264,3,Krishna,క్రిష్ణ,0,0
+297,680,Nirmal,4338,2,Kubeer,కుబీర్,34,4338
+298,700,Medchal Malkajgiri,6327,1,Kukatpally,కూకట్ పల్లి,0,0
+299,692,Siddipet,7521,1,Kukunoorpally,Kukunoorpally,0,0
+300,513,Medak,4468,1,Kulcharam,కుల్చారం,18,4468
+301,698,Vikarabad,4539,3,Kulkacharla,కుల్కచర్ల(M),28,4539
+302,680,Nirmal,4337,3,Kuntala,కుంటాల,33,4337
+303,688,Mahabubabad,4721,3,Kuravi,కురవి,50,4721
+304,509,Khammam,4755,1,Kusumanchi,కూసుమంచి,33,4755
+305,680,Nirmal,4345,3,Laxmanchanda,లక్ష్మణ్ చాంద,41,4345
+306,690,Bhadradri Kothagudem,6266,2,Laxmidevipalli,లక్ష్మీదేవిపల్లి,0,0
+307,694,Nagarkurnool,4598,2,Lingal,లింగాల్,50,4598
+308,689,Jangoan,4700,3,Lingalaghanpur,లింగాలఘణపూర్,29,4700
+309,685,Kamareddy,4388,2,Lingampet,లింగంపేట్,32,4388
+310,699,Kumuram Bheem Asifabad,6311,1,Lingapur,లింగాపూర్,0,0
+311,680,Nirmal,4342,2,Lokeswaram,లోకేశ్వరం,38,4342
+312,684,Mancherial,4353,2,Luxettipet,లక్సెట్టిపేట్,49,4353
+313,685,Kamareddy,4380,4,Machareddy,మాచారెడ్డి,24,4380
+314,693,Wanaparthy,6289,1,Madanapur,మదనాపురం,0,0
+315,696,Suryapet,6300,1,Maddirala,మద్దిరాల,0,0
+316,692,Siddipet,4673,4,Maddur,మద్దూరు,2,4673
+317,721,Narayanpet,4554,4,Maddur,మద్దూర్,6,4554
+318,518,Ranga Reddy,4564,2,Madgul,మాడ్గుల,16,4564
+319,509,Khammam,4766,1,Madhira,మధిర,44,4766
+320,685,Kamareddy,4372,3,Madnoor,మద్నూర్,16,4372
+321,514,Nalgonda,6305,2,Madugulapally,మడుగుల పల్లె,0,0
+322,721,Narayanpet,4590,4,Maganoor,మాగనూరు,42,4590
+323,688,Mahabubabad,4718,2,Mahabubabad,మహబూబాబాద్,47,4718
+324,512,Mahabubnagar,6258,1,Mahabubnagar Rural,మహబూబ్ నగర్ (రూరల్),0,0
+325,512,Mahabubnagar,4568,4,Mahabubnagar Urban,మహబూబ్ నగర్ (అర్బన్),20,4568
+326,687,Jayashankar Bhupalapally,4403,4,Mahadevpur,మహాదేవపూర్,11,4403
+327,518,Ranga Reddy,4544,2,Maheshwaram,మహేశ్వరం,33,4544
+328,516,Nizamabad,4367,2,Makloor,మక్లూర్,11,4367
+329,721,Narayanpet,4589,2,Makthal,మఖ్తల్,41,4589
+330,695,Jogulamba Gadwal,4604,2,Maldakal,మల్దకల్,56,4604
+331,687,Jayashankar Bhupalapally,4405,2,Malharrao,మల్హార్ రావు,13,4405
+332,700,Medchal Malkajgiri,4521,3,Malkajgiri,మల్కాజగిరి,10,4521
+333,720,Mulugu,7536,1,Mallampally,Mallampally,0,0
+334,681,Jagitial,4394,3,Mallapur,మల్లాపూర్,2,4394
+335,681,Jagitial,4413,2,Mallial,మల్యాల,20,4413
+336,680,Nirmal,4346,3,Mamada,మామడ,42,4346
+337,508,Karimnagar,4427,1,Manakondur,మానకొండూర్,34,4427
+338,518,Ranga Reddy,4547,2,Manchal,మంచాల్,36,4547
+339,684,Mancherial,4354,5,Mancherial,మంచిర్యాల్,50,4354
+340,684,Mancherial,4352,2,Mandamarri,మందమర్రి,48,4352
+341,720,Mulugu,4686,3,Mangapet,మంగపేట,15,4686
+342,513,Medak,6273,1,Manoharabad,మనోహరాబాద్,0,0
+343,691,Sangareddy,4451,3,Manoor,మనూర్,2,4451
+344,695,Jogulamba Gadwal,4611,5,Manopad,మనాపడ్,63,4611
+345,682,Peddapalli,4401,2,Manthani,మంథని,9,4401
+346,690,Bhadradri Kothagudem,4727,2,Manuguru,మణుగూరు,5,4727
+347,721,Narayanpet,6263,2,Marikal,మరికల్,0,0
+348,688,Mahabubabad,4720,3,Maripeda,మరిపెడ,49,4720
+349,692,Siddipet,6282,1,Markook,మర్కుక్,0,0
+350,698,Vikarabad,4512,2,Marpalle,మర్పల్లి(M),1,4512
+351,507,Hyderabad,4500,2,Marredpally,మారెడ్ పల్లి,5,4500
+352,514,Nalgonda,4649,2,Marriguda,మర్రిగూడ,37,4649
+353,513,Medak,7190,1,Masaipet,,0,0
+354,696,Suryapet,4670,3,Mattampally,మట్టంపల్లి,58,4670
+355,501,Adilabad,6222,2,Mavala,మావల,0,0
+356,513,Medak,4456,2,Medak,మెదక్,7,4456
+357,700,Medchal Malkajgiri,4519,2,Medchal,మేడ్చల్(M),8,4519
+358,681,Jagitial,4415,4,Medipalli,మేడిపల్లి,22,4415
+359,700,Medchal Malkajgiri,6318,1,Medipally,మేడిపల్లి,0,0
+360,696,Suryapet,4671,4,Mellachervu,మేళ్ళచెరువు,59,4671
+361,516,Nizamabad,6237,1,Mendora,మెండొర,0,0
+362,681,Jagitial,4417,7,Metpalli,మెట్ పల్లి,24,4417
+363,512,Mahabubnagar,4566,3,Midjil,మిడ్జిల్,18,4566
+364,692,Siddipet,4464,3,Mirdoddi,మిర్ దొడ్డి,14,4464
+365,514,Nalgonda,4664,1,Miryalaguda,మిర్యాలగూడ,52,4664
+366,691,Sangareddy,6278,1,Mogudampally,మొగుడంపల్లి,0,0
+367,687,Jayashankar Bhupalapally,4680,4,Mogullapally,మొగుళ్ళపల్లి,9,4680
+368,512,Mahabubnagar,7187,1,Mohammadabad,,0,0
+369,685,Kamareddy,7520,1,Mohammadnagar,Mohammadnagar,0,0
+370,518,Ranga Reddy,4528,1,Moinabad,మోయినా బాద్,17,4528
+371,698,Vikarabad,4513,2,Mominpet,మోమిన్ పేట్,2,4513
+372,512,Mahabubnagar,6260,2,Moosapet,మూసాపేట్,0,0
+373,516,Nizamabad,4362,3,Morthad,మోర్తాడ్,6,4362
+374,516,Nizamabad,6668,1,Mosara,మోస్రా,0,0
+375,697,Yadadri Bhuvanagiri,6309,2,Motakonduru,మూటకొండూరు,0,0
+376,696,Suryapet,4640,2,Mothey,మోతె,28,4640
+377,697,Yadadri Bhuvanagiri,4625,3,Mothkur,మోతుకూరు,13,4625
+378,680,Nirmal,4341,3,Mudhole,ముధోల్,37,4341
+379,509,Khammam,4758,1,Mudigonda,ముదిగొండ,36,4758
+380,700,Medchal Malkajgiri,6671,1,Muduchinthalapally,ముడుచింతలపల్లి ,0,0
+381,516,Nizamabad,6235,1,Mugpal,ముగ్పాల్,0,0
+382,690,Bhadradri Kothagudem,4748,3,Mulkalapally,ములకలపల్లి,26,4748
+383,692,Siddipet,4486,3,Mulug,ములుగు,36,4486
+384,720,Mulugu,4689,4,Mulug,ములుగు,18,4689
+385,696,Suryapet,4642,2,Munagala,మునగాల,30,4642
+386,691,Sangareddy,4477,3,Munipally,మునిపల్లి,27,4477
+387,514,Nalgonda,4647,2,Munugode,మునుగోడు,35,4647
+388,516,Nizamabad,6238,1,Mupkal,ముప్ కాల్,0,0
+389,507,Hyderabad,4501,1,Musheerabad,ముషీరాబాద్,6,4501
+390,683,Rajanna Sircilla,4434,2,Mustabad,ముస్తాబాద్,41,4434
+391,687,Jayashankar Bhupalapally,4404,5,Mutharam Mahadevpur,ముత్తారం (మహదేవ్ పూర్),12,4404
+392,682,Peddapalli,4406,3,Mutharam (Manthani),ముత్తారం(మంథని),14,4406
+393,696,Suryapet,4641,3,Nadigudem,నడిగూడెం,29,4641
+394,686,Hanumakonda,6547,4,Nadikuda,నడికూడ,0,0
+395,691,Sangareddy,6280,1,Nagalgidda,నాగల్ గిద్ద,0,0
+396,696,Suryapet,6298,1,Nagaram,నాగారం,0,0
+397,694,Nagarkurnool,4583,3,Nagarkurnool,నాగర్ కర్నూల్,35,4583
+398,685,Kamareddy,4387,3,Nagireddypet,నాగిరెడ్డిపెట్,31,4387
+399,514,Nalgonda,4636,1,Nakrekal,నకిరేకల్,24,4636
+400,514,Nalgonda,4646,1,Nalgonda,నల్లగొండ,34,4646
+401,522,Warangal,4692,2,Nallabelli,నల్లబెల్లి,21,4692
+402,514,Nalgonda,4654,2,Nampally,నాంపల్లి,42,4654
+403,507,Hyderabad,4504,1,Nampally,నాంపల్లి,9,4504
+404,518,Ranga Reddy,6321,2,Nandigama,నందిగామ,0,0
+405,516,Nizamabad,4359,2,Nandipet,నందిపేట్,3,4359
+406,692,Siddipet,4461,2,Nangnoor,నంగునూరు,12,4461
+407,692,Siddipet,6670,1,Narayanaraopet,నారాయణరావు పెట్,0,0
+408,691,Sangareddy,4452,4,Narayankhed,నారాయణఖేడ్,3,4452
+409,721,Narayanpet,4570,2,Narayanpet,నారయణ పేట్,22,4570
+410,697,Yadadri Bhuvanagiri,4648,3,Narayanpur,నారాయణపూర్,36,4648
+411,514,Nalgonda,4634,2,Narketpally,నార్కటుపల్లి,22,4634
+412,689,Jangoan,4675,3,Narmetta,నర్మెట్ట,4,4675
+413,501,Adilabad,4312,2,Narnoor,నార్నూర్,8,4312
+414,522,Warangal,4708,1,Narsampet,నర్సంపేట,37,4708
+415,513,Medak,4488,1,Narsapur,నర్సాపూర్,38,4488
+416,680,Nirmal,6208,2,Narsapur G,నర్సాపూర్ (జి),0,0
+417,688,Mahabubabad,4719,4,Narsimhulapet,నర్సింహులపేట,48,4719
+418,513,Medak,6272,1,Narsingi,నర్సింగి,0,0
+419,721,Narayanpet,4588,4,Narwa,నర్వ,40,4588
+420,684,Mancherial,6226,1,Naspur,నస్పూరు,0,0
+421,685,Kamareddy,6244,1,Nasurullabad,నసురుల్లాబాద్,0,0
+422,516,Nizamabad,4358,1,Navipet,నవీపేట్,2,4358
+423,512,Mahabubnagar,4556,4,Nawabpet,నవాబ్ పేట,8,4556
+424,698,Vikarabad,4514,2,Nawabpet,నవాబ్ పేట్,3,4514
+425,522,Warangal,4713,1,Nekkonda,నెక్కొండ,42,4713
+426,509,Khammam,4759,2,Nelakondapalli,నేలకొండపల్లి,37,4759
+427,688,Mahabubabad,4716,4,Nellikudur,నెల్లికుదురు,45,4716
+428,684,Mancherial,4331,3,Nennel,నెన్నెల్,27,4331
+429,501,Adilabad,4325,1,Neradigonda,నేరడిగొండ,21,4325
+430,696,Suryapet,4665,5,Nereducherla,నేరేడ్ చర్ల,53,4665
+431,514,Nalgonda,6308,1,Neredugommu,నేరెడుగొమ్ము,0,0
+432,514,Nalgonda,4661,4,Nidmanoor,నిడమనూరు,49,4661
+433,680,Nirmal,6210,4,Nirmal Rural,నిర్మల్ (రూరల్),0,0
+434,680,Nirmal,4344,6,Nirmal U,నిర్మల్ (యు),40,4344
+435,516,Nizamabad,4368,6,Nizamabad North,నిజామాబాదు నార్త్,12,4368
+436,516,Nizamabad,6233,1,Nizamabad Rural,నిజామాబాదు రూరల్,0,0
+437,516,Nizamabad,6385,1,Nizamabad South,నిజామాబాదు సౌత్,0,0
+438,513,Medak,6271,1,Nizampet,నిజాంపేట్,0,0
+439,691,Sangareddy,7535,2,Nizampet (28),Nizampet (28),0,0
+440,685,Kamareddy,4385,3,Nizamsagar,నిజాంసాగర్,29,4385
+441,696,Suryapet,4621,4,Nuthanakal,నూతనకల్లు,9,4621
+442,691,Sangareddy,4473,2,Nyalkal,న్యాల్ కల్,23,4473
+443,682,Peddapalli,4426,2,Odela,ఓదెల,33,4426
+444,694,Nagarkurnool,6294,1,Padara,పదర,0,0
+445,696,Suryapet,6301,2,Palakeedu,పాలకీడు,0,0
+446,689,Jangoan,4697,3,Palakurthy,పాలకుర్తి,26,4697
+447,682,Peddapalli,6215,3,Palakurthy,పాలకుర్తి,0,0
+448,687,Jayashankar Bhupalapally,6250,2,Palimela,పల్మెల,0,0
+449,690,Bhadradri Kothagudem,4737,3,Palvoncha,పాల్వంచ,15,4737
+450,685,Kamareddy,7519,1,Palwancha,Plawancha,0,0
+451,693,Wanaparthy,4601,2,Pangal,పాన్ గల్,53,4601
+452,513,Medak,4455,1,Papannapet,పాపన్నపేట్,6,4455
+453,698,Vikarabad,4540,2,Pargi,పరిగి,29,4540
+454,686,Hanumakonda,4679,3,Parkal,పర్కాల,8,4679
+455,522,Warangal,4714,1,Parvathagiri,పర్వతగిరి,43,4714
+456,691,Sangareddy,4494,4,Patancheru,పటాన్ చెరు,44,4494
+457,693,Wanaparthy,4602,5,Pebbair,పెబ్బెర్,54,4602
+458,514,Nalgonda,4658,4,Pedda Adesherlapally,పెద్ద అడిశర్లపల్లి,46,4658
+459,685,Kamareddy,6245,2,Pedda Kodapgal,పెద్ద కోడపగల్,0,0
+460,694,Nagarkurnool,4599,3,Peddakothapally,పెద్దకొత్తపల్లి,51,4599
+461,693,Wanaparthy,4594,2,Peddamandadi,పెద్ద మందడి,46,4594
+462,682,Peddapalli,4408,3,Peddapalli,పెద్దపల్లి,16,4408
+463,688,Mahabubabad,6256,1,Peddavangara,పెద్దవంగర,0,0
+464,514,Nalgonda,4659,2,Peddavoora,పెద్దవూర,47,4659
+465,698,Vikarabad,4533,4,Peddemul,పెద్దముల్,22,4533
+466,681,Jagitial,4421,5,Pegadapalli,పెగడపల్లి,28,4421
+467,680,Nirmal,6206,2,Pembi,పెంబి,0,0
+468,699,Kumuram Bheem Asifabad,6313,2,Penchicalpet,పెంచికల్ పేట్,0,0
+469,696,Suryapet,4643,2,Penpahad,పెనుపహడ్,31,4643
+470,694,Nagarkurnool,6292,2,Pentlavelli,పెంట్లవెల్లి,0,0
+471,509,Khammam,4752,1,Penuballi,పెనుబల్లి,30,4752
+472,690,Bhadradri Kothagudem,4725,3,Pinapaka,పినపాక,3,4725
+473,685,Kamareddy,4384,3,Pitlam,పిట్లం,28,4384
+474,516,Nizamabad,7534,1,Pothangal,Pothangal,0,0
+475,698,Vikarabad,4541,2,Pudur,పూడూర్(M),30,4541
+476,691,Sangareddy,4478,3,Pulkal,పుల్కల్,28,4478
+477,700,Medchal Malkajgiri,4518,5,Qutballapur,ఖుతుబుల్లాపూర్,7,4518
+478,509,Khammam,4757,3,Raghunadhapalem,రఘునాథపాలెం,35,4757
+479,689,Jangoan,4698,4,Ragunathpally,రఘునాథపల్లి,27,4698
+480,681,Jagitial,4395,2,Raikal,రాయికల్,3,4395
+481,691,Sangareddy,4472,2,Raikode,రాయకోడ్,22,4472
+482,692,Siddipet,6283,1,Raipole,రాయపోల్,0,0
+483,685,Kamareddy,6241,1,Rajampet,రాజంపెట్,0,0
+484,697,Yadadri Bhuvanagiri,4615,3,Rajapeta,రాజాపేట,3,4615
+485,512,Mahabubnagar,6261,1,Rajapur,రాజాపూర్,0,0
+486,518,Ranga Reddy,4527,2,Rajendranagar,రాజేంద్ర నగర్,16,4527
+487,695,Jogulamba Gadwal,6296,1,Rajoli,రాజోలి,0,0
+488,508,Karimnagar,4423,1,Ramadugu,రామడుగు,30,4423
+489,682,Peddapalli,6216,3,Ramagiri,రామగిరి,0,0
+490,682,Peddapalli,4399,5,Ramagundam,రామగుండం,7,4399
+491,697,Yadadri Bhuvanagiri,4632,3,Ramannapet,రామన్నపేట,20,4632
+492,685,Kamareddy,6243,2,Ramareddy,రామారెడ్డి,0,0
+493,513,Medak,4457,2,Ramayampet,రామాయంపేట,8,4457
+494,691,Sangareddy,4495,3,Ramchandrapuram,రామచంద్రాపురం,45,4495
+495,522,Warangal,4703,2,Rayaparthy,రాయపర్తి,32,4703
+496,699,Kumuram Bheem Asifabad,4327,3,Rebbena,రెబ్బెన,23,4327
+497,513,Medak,4471,2,Regode,రేగోడు,21,4471
+498,687,Jayashankar Bhupalapally,4690,3,Regonda,రేగోండ,19,4690
+499,516,Nizamabad,4357,2,Renjal,రేంజల్,1,4357
+500,693,Wanaparthy,6286,3,Revally,రేవల్లి,0,0
+501,683,Rajanna Sircilla,6219,1,Rudrangi,రుద్రంగి,0,0
+502,516,Nizamabad,6240,1,Rudrur,రుద్రూర్,0,0
+503,685,Kamareddy,4381,4,Sadashivanagar,సదాశివ్ నగర్,25,4381
+504,691,Sangareddy,4490,2,Sadasivpet,సదాశివపేట్,40,4490
+505,507,Hyderabad,4511,2,Saidabad,సైదాబాద్,16,4511
+506,516,Nizamabad,7532,1,Saloora,Saloora,0,0
+507,691,Sangareddy,4492,3,Sangareddy,సంగారెడ్డి,42,4492
+508,522,Warangal,4705,5,Sangem,సంగెం,34,4705
+509,681,Jagitial,4396,5,Sarangapur,సారంగాపూర్,4,4396
+510,680,Nirmal,4336,4,Sarangapur,సారంగపూర్,32,4336
+511,518,Ranga Reddy,4526,3,Saroornagar,సరూర్ నగర్,15,4526
+512,501,Adilabad,7515,1,Sathnala,Sathnala,0,0
+513,509,Khammam,4751,2,Sathupalli,సత్తుపల్లి,29,4751
+514,507,Hyderabad,4498,1,Secunderabad,సికింద్రాబాద్,3,4498
+515,688,Mahabubabad,7518,1,Seerole,Seerole,0,0
+516,518,Ranga Reddy,4516,1,Serilingampally,శేరిలింగంపల్లి,5,4516
+517,518,Ranga Reddy,4542,1,Shabad,షాబాద్,31,4542
+518,507,Hyderabad,4496,1,Shaikpet,షేక్ పేట్,1,4496
+519,514,Nalgonda,4624,2,Shaligouraram,శాలిగౌరారం,12,4624
+520,700,Medchal Malkajgiri,4520,4,Shamirpet,షామీర్ పేట్,9,4520
+521,518,Ranga Reddy,4543,1,Shamshabad,శంషాబాద్,32,4543
+522,513,Medak,4454,2,Shankarampet (A),శంకరంపేట్ (ఎ),5,4454
+523,513,Medak,4467,2,Shankarampet (R),శంకరంపేట(ఆర్),17,4467
+524,508,Karimnagar,4441,1,Shankarapatnam,శంకరపట్నం,48,4441
+525,518,Ranga Reddy,4515,1,Shankarpalle,శంకర్ పల్లి,4,4515
+526,686,Hanumakonda,4691,2,Shayampet,శాయంపేట్,20,4691
+527,513,Medak,4487,2,Shivampet,శివ్వంపేట్,37,4487
+528,692,Siddipet,6281,2,Siddipet Rural,సిద్దిపేట (రూరల్),0,0
+529,692,Siddipet,4459,4,Siddipet Urban,సిద్దిపేట (అర్బన్),10,4459
+530,509,Khammam,4744,1,Singareni,సింగరేణి,22,4744
+531,683,Rajanna Sircilla,4435,3,Sircilla,సిరిసిల్ల,42,4435
+532,691,Sangareddy,6279,1,Sirgapoor,సిర్గాపూర్,0,0
+533,501,Adilabad,6224,3,Sirikonda,సిరికొండ,0,0
+534,516,Nizamabad,4379,3,Sirikonda,సిరికోండ,23,4379
+535,699,Kumuram Bheem Asifabad,4315,2,Sirpur (T),సిర్పూర్ (టి),11,4315
+536,699,Kumuram Bheem Asifabad,4326,4,Sirpur U,సిర్పూర్ ( యు ),22,4326
+537,680,Nirmal,6209,2,Soan,సోన్,0,0
+538,501,Adilabad,7516,1,Sonala,Sonala,0,0
+539,682,Peddapalli,4407,2,Srirampur,శ్రీ రాంపూర్,15,4407
+540,693,Wanaparthy,6288,3,Srirangapur,శ్రీ రంగాపూర్,0,0
+541,690,Bhadradri Kothagudem,6265,1,Sujathanagar,సుజాతనగర్,0,0
+542,682,Peddapalli,4425,3,Sulthanabad,సుల్తానాబాద్,32,4425
+543,696,Suryapet,4638,2,Suryapet,సూర్యాపేట,26,4638
+544,694,Nagarkurnool,4582,2,Tadoor,తాడూరు,34,4582
+545,720,Mulugu,4687,3,Tadvai,తాడ్వాయి (సమ్మక్క సారక్క),16,4687
+546,685,Kamareddy,4389,3,Tadwai,తాడ్వాయి,33,4389
+547,501,Adilabad,4309,1,Talamadugu,తలమడుగు,5,4309
+548,501,Adilabad,4305,3,Tamsi,తాంసి,1,4305
+549,698,Vikarabad,4534,2,Tandur,తాండూర్,23,4534
+550,684,Mancherial,4332,2,Tandur,తాండూర్,28,4332
+551,680,Nirmal,4340,2,Tanoor,తానూర్,36,4340
+552,513,Medak,4469,1,Tekmal,టేక్మాల్,19,4469
+553,690,Bhadradri Kothagudem,4739,3,Tekulapalli,టేకులపల్లి,17,4739
+554,687,Jayashankar Bhupalapally,6248,1,Tekumatla,టేకుమట్ల,0,0
+555,694,Nagarkurnool,4581,3,Telkapally,తెల్కపల్లి,33,4581
+556,518,Ranga Reddy,4562,5,Thalakondapally,తలకోండపల్లి,14,4562
+557,509,Khammam,4762,2,Thallada,తల్లాడ,40,4762
+558,683,Rajanna Sircilla,6217,1,Thangallapalli,తంగళ్ల పల్లి,0,0
+559,689,Jangoan,6257,1,Tharigoppula,తరిగొప్పుల,0,0
+560,694,Nagarkurnool,4575,2,Thimmajipet,తిమ్మాజీపేట్,27,4575
+561,508,Karimnagar,4438,3,Thimmapur LMD,తిమ్మాపూర్(LMD),45,4438
+562,514,Nalgonda,4645,3,Thipparthy,తిప్పర్తి,33,4645
+563,696,Suryapet,4619,4,Thirumalagiri,తిర్మలగిరి,7,4619
+564,692,Siddipet,4463,2,Thoguta,తొగుట,13,4463
+565,688,Mahabubabad,4715,3,Thorrur,తొర్రూర్,44,4715
+566,696,Suryapet,4620,5,Thungaturthy,తుంగతుర్తి,8,4620
+567,697,Yadadri Bhuvanagiri,4614,3,Thurkapally,తుర్కపల్లి,2,4614
+568,514,Nalgonda,6306,1,Tirumalagiri Sagar,తిరుమలగిరి సాగర్,0,0
+569,509,Khammam,4754,2,Tirumalayapalem,తిరుమలాయపాలెం,32,4754
+570,507,Hyderabad,4499,2,Tirumalgiri,తిరుమలగిరి,4,4499
+571,699,Kumuram Bheem Asifabad,4333,3,Tiryani,తిర్యాని,29,4333
+572,513,Medak,4482,3,Toopran,తూప్రాన్,32,4482
+573,514,Nalgonda,4662,4,Tripuraram,త్రిపురారం,50,4662
+574,695,Jogulamba Gadwal,6299,3,Undavelly,ఉండవెల్లి,0,0
+575,700,Medchal Malkajgiri,4524,2,Uppal,ఉప్పల్,13,4524
+576,694,Nagarkurnool,4580,2,Uppununthala,ఉప్పునుంతల,32,4580
+577,694,Nagarkurnool,6295,3,Urkonda,ఊర్కొండ,0,0
+578,721,Narayanpet,4571,2,Utkoor,ఉట్కురు,23,4571
+579,501,Adilabad,4321,1,Utnoor,ఉట్నూర్,17,4321
+580,516,Nizamabad,4365,2,Vailpoor,వేల్పూర్,9,4365
+581,697,Yadadri Bhuvanagiri,4627,2,Valigonda,వలిగొండ,15,4627
+582,694,Nagarkurnool,4577,3,Vangoor,వంగూరు,29,4577
+583,516,Nizamabad,4376,4,Varni,వర్ని,20,4376
+584,691,Sangareddy,6291,2,Vatpally,వట్ పల్లి,0,0
+585,508,Karimnagar,4439,1,Veenavanka,వీణవంక,46,4439
+586,683,Rajanna Sircilla,6220,2,Veernapalli,వీర్న పల్లి,0,0
+587,686,Hanumakonda,6252,4,Velair,వేలేరు,0,0
+588,694,Nagarkurnool,4565,3,Veldanda,వేల్దండ,17,4565
+589,681,Jagitial,4398,5,Velgatur,వెల్గటూరు,6,4398
+590,684,Mancherial,4330,4,Vemanpally,వేమన్ పల్లి,26,4330
+591,509,Khammam,4768,1,Vemsoor,వేంసూరు,46,4768
+592,514,Nalgonda,4644,3,Vemulapally,వేములపల్లి,32,4644
+593,683,Rajanna Sircilla,4430,4,Vemulawada,వేములవాడ,37,4430
+594,683,Rajanna Sircilla,6218,2,Vemulawada Rural,వేములవాడ రూరల్,0,0
+595,720,Mulugu,4684,3,Venkatapur,వెంకటాపూర్,13,4684
+596,720,Mulugu,4724,3,Venkatapuram,వెంకటాపురం,2,4724
+597,698,Vikarabad,4530,3,Vikarabad,వికారాబాద్,19,4530
+598,508,Karimnagar,4445,2,V.Saidapur,సైదాపూర్,52,4445
+599,695,Jogulamba Gadwal,4610,4,Waddepally,వడ్డెపల్లి,62,4610
+600,720,Mulugu,4723,4,Wajedu,వాజేడు,1,4723
+601,693,Wanaparthy,4595,2,Wanaparthy,వనపర్తి,47,4595
+602,699,Kumuram Bheem Asifabad,4314,3,Wankidi,వాంకిడి,10,4314
+603,522,Warangal,4706,5,Warangal,వరంగల్,35,4706
+604,522,Warangal,4704,1,Wardhannapet,వర్దన్నపేట,33,4704
+605,692,Siddipet,4485,3,Wargal,వర్గల్,35,4485
+606,693,Wanaparthy,4608,6,Weepangandla,వీపన్ గండ్ల,60,4608
+607,509,Khammam,4764,1,Wyra,వైరా,42,4764
+608,518,Ranga Reddy,4548,1,Yacharam,యాచారం,37,4548
+609,697,Yadadri Bhuvanagiri,4616,3,Yadagirigutta,యాదగిరి గుట్ట,4,4616
+610,516,Nizamabad,4369,3,Yedapally,ఎడపల్లి,13,4369
+611,693,Wanaparthy,7533,2,Yedula,Yedula,0,0
+612,698,Vikarabad,4536,2,Yelal,యాలాల్(M),25,4536
+613,513,Medak,4481,2,Yeldurthy,ఎల్దుర్తి,31,4481
+614,690,Bhadradri Kothagudem,4740,2,Yellandu,ఎల్లందు,18,4740
+615,683,Rajanna Sircilla,4432,4,Yellareddipet,యెల్లరెడ్డి పేట్,39,4432
+616,685,Kamareddy,4386,2,Yellareddy,ఎల్లారెడ్డి,30,4386
+617,516,Nizamabad,6239,1,Yergatla,ఎర్ గట్ల,0,0
+618,695,Jogulamba Gadwal,7517,2,Yerravalli,Yerravalli,0,0
+619,509,Khammam,4767,1,Yerrupalem,ఎర్రుపాలెం,45,4767
+620,689,Jangoan,4696,2,Zaffergadh,జఫర్ గడ్,25,4696
+621,691,Sangareddy,4474,3,Zahirabad,జహీరాబాద్,24,4474

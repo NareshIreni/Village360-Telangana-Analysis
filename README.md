@@ -164,6 +164,23 @@ Dashboard screenshots are available in the `Screenshots` folder.
 
 The complete Power BI report is available in the `Power BI` folder.
 
+### Dashboard Preview
+
+#### 01 – Overview
+![Overview Dashboard](screenshots/01_Overview.png)
+
+#### 02 – Demographics
+![Demographics Dashboard](screenshots/02_Demographics.png)
+
+#### 03 – Workforce
+![Workforce Dashboard](screenshots/03_Workforce.png)
+
+#### 04 – Social Development
+![Social Development Dashboard](screenshots/04_Social_Development.png)
+
+#### 05 – District Details
+![District Details Dashboard](screenshots/05_District_Details.png)
+
 ## Repository Structure
 
 ```text
@@ -182,14 +199,14 @@ village360_telangana/
 │   ├── 01_data_validation.sql
 │   └── 02_data_analysis.sql
 │
-├── Screenshots/
+├── screenshots/
 │   ├── 01_Overview.png
 │   ├── 02_Demographics.png
 │   ├── 03_Workforce.png
 │   ├── 04_Social_Development.png
 │   └── 05_District_Details.png
 │
-└── Power BI/
+└── powerBI/
     └── Village360_Telangana_Analysis.pbix
 ```
 

@@ -2,13 +2,13 @@
 
 ## About the Project
 
-Village360 is a data analytics project I developed to explore village-level demographics, social composition, literacy and workforce patterns across Telangana.
+Village360 is an end-to-end data analytics and full-stack development project I developed to explore village-level demographics, social composition, literacy and workforce patterns across Telangana.
 
-I wanted to bring together two different sources of information: Census 2011 data and the Local Government Directory (LGD). The main challenge was preparing these datasets, matching village records and making the resulting data useful for analysis.
+I brought together two different sources of information: Census 2011 data and the Local Government Directory (LGD). The main challenge was preparing these datasets, matching village records and making the resulting data useful for analysis.
 
-I used Python for data preparation and exploration, MySQL for database management and SQL analysis, and Power BI to build an interactive dashboard.
+I used Python for data preparation and exploration, MySQL and SQL for database management and analysis, Power BI for interactive reporting, and Node.js, Express.js and React.js to develop a full-stack web application.
 
-This project covers the complete process, from working with raw datasets to presenting the final findings through visual reports.
+The project covers the complete process, from raw data preparation and analytical investigation to interactive dashboards and API-driven web application development.
 
 ## What I wanted to explore
 
@@ -47,13 +47,19 @@ The two sources were prepared and integrated using village-level identifiers.
 |---|---|
 | Python | Data preparation, cleaning and analysis |
 | Pandas | Data manipulation and transformation |
-| Matplotlib & Seaborn | Exploratory data visualization |
+| Matplotlib | Exploratory data visualization |
 | MySQL | Database creation and data storage |
 | SQL | Data validation and analytical queries |
 | Power BI | Dashboard development |
 | DAX | Measures, KPIs and dynamic titles |
 | Jupyter Notebook | Python development |
-
+| Node.js | Backend runtime environment |
+| Express.js | REST API development |
+| React.js | Frontend development |
+| JavaScript | Frontend application logic |
+| Recharts | Interactive charts and visualizations |
+| CSS | Dashboard styling and responsive design |
+| npm | Package and dependency management |
 
 ## Project Process
 
@@ -117,7 +123,7 @@ Focuses on literacy, SC/ST population shares and sex ratio.
 
 **05 – District Details**
 
-Allows users to explore individual districts through sub-district-level charts and drill-through functionality.
+Allows users to explore individual districts through sub-district-level charts and interactive filters.
 
 I also added district and sub-district slicers, dynamic report titles, KPI cards and navigation buttons to make the report easier to explore.
 
@@ -180,7 +186,7 @@ These figures are based on the matched rural Census records used in this project
 
 I created five report pages to present the findings.
 
-Dashboard screenshots are available in the `Screenshots` folder.
+Dashboard screenshots are available in the `screenshots` folder.
 
 | Page | Focus |
 |---|---|
@@ -190,7 +196,7 @@ Dashboard screenshots are available in the `Screenshots` folder.
 | 04 | Social Development |
 | 05 | District Details |
 
-The complete Power BI report is available in the `Power BI` folder.
+The complete Power BI report is available at `powerBI/Village360_Telangana_Analysis.pbix`.
 
 ### Dashboard Preview
 
@@ -212,31 +218,48 @@ The complete Power BI report is available in the `Power BI` folder.
 ## Repository Structure
 
 ```text
-village360_telangana/
+Village360-Telangana-Analysis/
 │
-├── README.md
+├── backend/
+│   ├── server.js
+│   ├── db.js
+│   ├── package.json
+│   ├── package-lock.json
+│   └── .env.example
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── DistrictLiteracyChart.jsx
+│   │   │   ├── DistrictLiteracyRateChart.jsx
+│   │   │   ├── GenderWorkforceChart.jsx
+│   │   │   ├── LiteracyChart.jsx
+│   │   │   ├── PopulationChart.jsx
+│   │   │   ├── PopulationCompositionChart.jsx
+│   │   │   ├── SocialGroupChart.jsx
+│   │   │   └── WorkforceChart.jsx
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── index.html
+│   ├── package.json
+│   ├── package-lock.json
+│   └── vite.config.js
 │
 ├── data/
-│   ├── raw_data/
-│   └── processed/
-│
+├── documentation/
+├── powerBI/
 ├── python/
-│   └── Village360_Python_Data_Preparation_and_EDA.ipynb
-│
-├── sql/
-│   ├── 01_data_validation.sql
-│   └── 02_data_analysis.sql
-│
 ├── screenshots/
-│   ├── 01_Overview.png
-│   ├── 02_Demographics.png
-│   ├── 03_Workforce.png
-│   ├── 04_Social_Development.png
-│   └── 05_District_Details.png
+├── sql/
 │
-└── powerBI/
-    └── Village360_Telangana_Analysis.pbix
+├── .gitignore
+└── README.md
 ```
+
+*Note: Dependency folders such as `node_modules` and local environment configuration files are excluded from the repository.*
 
 ## Important Notes About the Data
 
@@ -252,18 +275,130 @@ The Census data also reflects historical administrative boundaries and classific
 
 ## Running the Project
 
-To explore or reproduce the work:
+Follow these steps to set up and run Village360 locally.
 
-1. Download or clone the repository.
-2. Install Python and the required libraries.
-3. Open the notebook in the `python` folder using Jupyter Notebook.
-4. Obtain the original Census and LGD datasets.
-5. Update local file paths where necessary.
-6. Run the notebook to prepare the datasets.
-7. Create the MySQL database and execute the SQL scripts.
-8. Connect Power BI to the prepared MySQL database.
+### Prerequisites
 
-The original large Census workbook is not included in the repository because of its file size.
+Install the following software:
+
+- Python and Jupyter Notebook
+- MySQL Server and MySQL Workbench
+- Node.js and npm
+- Power BI Desktop
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/NareshIreni/Village360-Telangana-Analysis.git
+cd Village360-Telangana-Analysis
+```
+### 2. Data Preparation – Python
+
+1. Install Python and Jupyter Notebook.
+2. Install the required Python libraries:
+
+   ```bash
+   python -m pip install pandas numpy matplotlib openpyxl jupyter
+   ```
+
+3. Obtain the original Census 2011 and LGD source datasets.
+4. Open the following notebooks from the `python` folder:
+   - `Village360_Data_Cleaning.ipynb`
+   - `Village360_Python_Data_Preparation_and_EDA.ipynb`
+5. Update the dataset file paths according to your local environment.
+6. Run the notebook cells sequentially.
+
+The original large Census workbook and source datasets are not included in this repository.
+
+### 3. Database Setup – MySQL
+
+1. Install MySQL Server and MySQL Workbench.
+2. Create a database named `village360`.
+3. Create the following four tables using the database schemas:
+
+   - `lgd_districts`
+   - `lgd_subdistricts`
+   - `lgd_villages`
+   - `census_village_data`
+
+4. Import the prepared CSV files from `data/processed` into their corresponding tables:
+
+   | MySQL Table | CSV File |
+   |---|---|
+   | `lgd_districts` | `LGD_Districts_Cleaned.csv` |
+   | `lgd_subdistricts` | `LGD_SubDistricts_Cleaned.csv` |
+   | `lgd_villages` | `LGD_Villages_Cleaned.csv` |
+   | `census_village_data` | `Census_Village_SQL_Ready.csv` |
+
+5. During import, map CSV columns to the corresponding MySQL table columns. Some LGD CSV files contain additional fields that are not required in the database tables.
+
+6. Execute the SQL scripts in the `sql` folder:
+
+   - `01_data_validation.sql` – performs database validation checks.
+   - `02_data_analysis.sql` – contains analytical queries for exploring village-level and district-level data.
+
+The database contains LGD administrative information and Census 2011 demographic, social, literacy and workforce data.
+
+### 4. Backend Setup – Node.js and Express
+
+Make sure MySQL Server is running and the `village360` database has been created and populated.
+
+Open a terminal and navigate to the backend folder:
+
+```bash
+cd backend
+npm install
+```
+
+Create your local environment configuration:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Open the `.env` file and update the database credentials according to your local MySQL configuration.
+
+Start the backend server:
+
+```bash
+node server.js
+```
+
+The backend runs at:
+
+`http://localhost:5000`
+
+**Note:** The `.env` file contains local database credentials and is excluded from GitHub. Use `.env.example` as a template.
+
+### 5. Frontend Setup – React and Vite
+
+Open another terminal and navigate to the frontend folder:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local development URL displayed by Vite, normally:
+
+`http://localhost:5173`
+
+The React application communicates with the Express backend to retrieve data from MySQL.
+
+### 6. Power BI Dashboard
+
+1. Open the Power BI report (`.pbix`) available in the `powerBI` folder.
+2. If prompted, configure the MySQL database connection using your local database credentials.
+3. Refresh the data if required to load the latest database information.
+
+### Additional Notes
+
+- Local database credentials are stored in `.env` and are not committed to GitHub.
+- Use `.env.example` as a reference for the required environment variables.
+- Original source datasets and large raw files must be obtained separately.
+- Backend and frontend dependencies are installed independently using npm.
 
 ## About Me
 
@@ -273,6 +408,6 @@ MCA Graduate | Aspiring Data Analyst
 
 I am interested in working with data, finding patterns and turning raw information into meaningful insights.
 
-This project gave me practical experience with Python, SQL, MySQL and Power BI, particularly in handling large datasets, validating data relationships and developing interactive dashboards.
+This project gave me practical experience with Python, SQL, MySQL and Power BI, along with backend API development using Node.js and Express.js and frontend development using React.js. It strengthened my understanding of data preparation, database management, analytical reporting and building interactive data-driven applications.
 
 **GitHub:** [NareshIreni](https://github.com/NareshIreni)

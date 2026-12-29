@@ -31,3 +31,6 @@ Thumbs.db
 
 # Older Python notebooks
 python/Village360_Data_Cleaning.ipynb
+
+# Node.js dependencies
+node_modules/

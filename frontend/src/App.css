@@ -1,0 +1,433 @@
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  flex: 0 0 240px;
+  background:#172554;
+color:#ffffff;
+padding: 24px 20px;
+min-height:100vh;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+padding:30px;
+background:#f4f6f9;
+overflow-x:hidden;
+}
+.sidebar h2
+{font-size: 24px;
+    margin-bottom: 35px;
+    font-weight: 700;
+    color:#ffffff;
+
+}
+
+.sidebar nav p{
+padding: 12px;
+margin-bottom: 10px;
+border-radius: 6px;
+cursor: pointer;
+transition: 0.3s;
+
+}
+
+.sidebar nav p:hover{
+background: #263b70;
+
+}
+
+.main-content header h1{
+font-size: 28px;
+color: #172554;
+margin-bottom: 8px;
+
+}
+
+.main-content header p{
+font-size: 14px;
+color:#64748b;
+
+}
+
+.kpi-container {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 24px;
+  width: 100%;
+}
+
+.kpi-card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.kpi-card h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.kpi-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+}
+
+.kpi-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.10);
+}
+
+.kpi-card p {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.kpi-card p {
+  font-size: 26px;
+  font-weight: 700;
+  color: #172554;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .kpi-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .kpi-container {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+  .sidebar h2 {
+    font-size: 17px;
+  }
+
+  .sidebar nav button {
+    padding: 10px 6px;
+    font-size: 11px;
+  }
+
+  .main-content {
+    min-width: 0;
+    padding: 16px 10px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  header p {
+    font-size: 11px;
+  }
+
+  .section-heading h2 {
+    font-size: 17px;
+  }
+
+  .section-heading p {
+    font-size: 11px;
+  }
+
+  .kpi-card {
+    padding: 16px;
+    min-width: 0;
+  }
+
+  .kpi-card p {
+    font-size: 20px;
+    overflow-wrap: anywhere;
+  }
+
+.sidebar{
+flex: 0 0 160px}
+
+
+.sidebar {
+  width: 220px;
+  flex: 0 0 220px;
+  padding: 24px 16px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 35px;
+}
+
+.sidebar nav button {
+  width: 100%;
+  padding: 13px 15px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #dbeafe;
+  text-align: left;
+  font-size: 11.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar nav button:hover {
+  background: #263b75;
+  color: white;
+}
+
+.sidebar nav button.active {
+  background: #3155a6;
+  color: white;
+  font-weight: 600;
+}
+
+.section-heading {
+  margin: 20px 0 18px;
+}
+
+.section-heading h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.section-heading p {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.chart-container {
+  background: #ffffff;
+  padding: 24px;
+  margin-top: 24px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 500px;
+}
+
+
+
+.chart-container h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 16px;
+}
+
+.custom-tooltip {
+  background: #ffffff;
+  padding: 12px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.custom-tooltip p {
+  font-size: 13px;
+  color: #334155;
+  margin: 4px 0;
+}
+
+.custom-tooltip p:first-child {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.district-literacy-chart {
+  max-width: 100%;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 22px;
+  width: 100%;
+  margin-top: 24px;
+}
+
+.charts-grid .chart-container {
+  max-width: 100%;
+  margin-top: 0;
+  min-width: 0;
+}
+
+.charts-grid:not(.workforce-charts-grid) .chart-container:first-child {
+  max-width: 500px;
+}
+
+.workforce-charts-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.workforce-charts-grid .chart-container {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .workforce-charts-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    width: 110px;
+    flex: 0 0 110px;
+    padding: 18px 8px;
+  }
+
+  .workforce-charts-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.district-chart-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.district-chart-inner {
+  width: 100%;
+  min-width: 650px;
+  height: 750px;
+}
+
+/* District Details Filters */
+
+.district-filter-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding: 24px;
+  margin: 24px 0;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.district-level-filter,
+.subdistrict-filter,
+.village-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.district-filter label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Selected Village Information */
+
+.selected-village-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 24px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.selected-village-card h3 {
+  grid-column: 1 / -1;
+  margin: 0 0 5px;
+  color: #172554;
+  font-size: 18px;
+}
+
+.selected-village-card p {
+  margin: 0;
+  padding: 14px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #334155;
+  line-height: 1.6;
+}
+
+.selected-village-card strong {
+  display: block;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+/* District Details Dropdown Styling */
+
+.district-filter select {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  font-size: 14px;
+  color: #1e293b;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.district-filter select:hover {
+  border-color: #64748b;
+}
+
+.district-filter select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Tablet Layout */
+@media (max-width: 900px) {
+
+  .district-filter-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .selected-village-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+
+  .district-filter-controls {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    gap: 16px;
+  }
+
+  .selected-village-card {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .selected-village-card h3 {
+    font-size: 16px;
+  }
+
+}

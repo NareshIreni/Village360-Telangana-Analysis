@@ -54,6 +54,7 @@ The two sources were prepared and integrated using village-level identifiers.
 | DAX | Measures, KPIs and dynamic titles |
 | Jupyter Notebook | Python development |
 
+
 ## Project Process
 
 ### 1. Data Preparation and Analysis – Python
@@ -119,6 +120,33 @@ Focuses on literacy, SC/ST population shares and sex ratio.
 Allows users to explore individual districts through sub-district-level charts and drill-through functionality.
 
 I also added district and sub-district slicers, dynamic report titles, KPI cards and navigation buttons to make the report easier to explore.
+
+### 4. Full-Stack Web Application Development – Node.js and React
+
+To make the analysis accessible through a web application, I extended Village360 into a full-stack project.
+
+**Backend – Node.js, Express.js and MySQL**
+
+I developed REST APIs using Node.js and Express.js and connected the backend to the Village360 MySQL database.
+
+The APIs retrieve:
+- District information and population statistics.
+- Demographic, workforce and social development indicators.
+- Sub-district and village information.
+- Demographic statistics for selected sub-districts and villages.
+
+**Frontend – React.js**
+
+I developed an interactive dashboard using React.js, JavaScript, CSS and Recharts.
+
+The web application includes:
+- Overview, Demographics, Workforce and Social Development pages.
+- Interactive KPI cards and charts.
+- District, sub-district and village selection through cascading dropdowns.
+- Dynamic demographic statistics based on the selected location.
+- A village information card displaying the selected village's details.
+
+This full-stack extension allows users to explore the village-level data through an interactive web interface, in addition to the Power BI report.
 
 ## Some Results from the Analysis
 
